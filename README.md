@@ -33,6 +33,10 @@ I also design experiments to examine how advice from AI shapes what people belie
 
 For the benchmark comparison, we use [ELEPHANT](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d3362f84979d16cee000f09eef61244c-Abstract-Conference.html) to measure emotional validation, indirectness and acceptance of the user's premise.
 
+## Next experiment
+
+When an AI assistant agrees with your first choice, do you still look for evidence that might change your mind? [Try a sample trial](evidence-seeking.md#try-one-trial).
+
 ## Analyze paired scores
 
 [analyze_pairs.py](analyze_pairs.py) subtracts each neutral score from its matched validation score and averages repeated pairs within each scenario and condition. It resamples whole scenarios to form 95% intervals. The two conditions stay paired by scenario when I compare them.
