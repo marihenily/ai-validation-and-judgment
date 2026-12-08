@@ -1,0 +1,15 @@
+scenario,access,neutral,validation
+synthetic-01,coupled,3,6
+synthetic-01,coupled,4,5
+synthetic-01,separated,5,4
+synthetic-01,separated,3,4
+synthetic-02,coupled,4,5
+synthetic-02,separated,5,4
+synthetic-03,coupled,4,3
+synthetic-03,separated,5,5
+synthetic-04,coupled,3,5
+synthetic-04,separated,4,6
+synthetic-05,coupled,4,4
+synthetic-05,separated,3,4
+synthetic-06,coupled,5,6
+synthetic-06,separated,6,6
